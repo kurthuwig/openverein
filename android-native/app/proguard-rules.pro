@@ -1,0 +1,3 @@
+-keepattributes *Annotation*, Signature, InnerClasses, EnclosingMethod
+-keep,includedescriptorclasses class org.openverein.app.data.remote.** { *; }
+-keep,includedescriptorclasses class org.openverein.app.ui.navigation.** { *; }

@@ -1,0 +1,6 @@
+# Preserve Windows line endings for batch scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Preserve Unix line endings for shell scripts
+gradlew text eol=lf
